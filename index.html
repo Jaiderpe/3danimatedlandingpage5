@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexFinance - Asesoría Financiera y Jurídica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Actualizada la ruta del CSS a la carpeta assets/ -->
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <!-- Cubos flotantes 3D en el fondo -->
+    <div class="floating-cubes">
+        <div class="cube cube-1"></div>
+        <div class="cube cube-2"></div>
+        <div class="cube cube-3"></div>
+        <div class="cube cube-4"></div>
+        <div class="cube cube-5"></div>
+        <div class="cube cube-6"></div>
+        <div class="cube cube-7"></div>
+    </div>
+
+    <!-- Header fijo -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 3L2 8v13l10 5 10-5V8L12 3z"/>
+                            <path d="M12 22v-9"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text animate-text">LexFinance</span>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#servicios" class="animate-text">Servicios</a>
+                    <a href="#expertise" class="animate-text">Expertise</a>
+                    <a href="#precios" class="animate-text">Precios</a>
+                    <a href="#contacto" class="animate-text">Contacto</a>
+                </div>
+
+                <button class="btn-primary">
+                    Agendar Consulta
+                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">
+                <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M12 14l-4 4h8l-4-4z"/>
+                    <path d="M3 22l9-9 9 9"/>
+                </svg>
+                <span class="animate-text">+15 años de experiencia en el sector</span>
+            </div>
+
+            <h1 class="hero-title animate-text">
+                Asesoría que <span class="highlight">impulsa</span> tu crecimiento
+            </h1>
+
+            <p class="hero-subtitle animate-text">
+                Soluciones estratégicas en finanzas y derecho para empresas que buscan excelencia y seguridad en cada decisión.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="btn-secondary btn-pulse">
+                    Comenzar Ahora
+                    <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+                <button class="btn-outline">
+                    Ver Casos de Éxito
+                </button>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number animate-text">500+</div>
+                    <div class="stat-label animate-text">Clientes Atendidos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number animate-text">98%</div>
+                    <div class="stat-label animate-text">Satisfacción</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number animate-text">$2B+</div>
+                    <div class="stat-label animate-text">Gestionado</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dado gigante 3D en el fondo -->
+        <div class="dice-container">
+            <div class="dice">
+                <div class="dice-face front"></div>
+                <div class="dice-face back"></div>
+                <div class="dice-face right"></div>
+                <div class="dice-face left"></div>
+                <div class="dice-face top"></div>
+                <div class="dice-face bottom"></div>
+            </div>
+        </div>
+
+        <!-- Formas geométricas flotantes -->
+        <div class="shape-circle"></div>
+        <div class="shape-triangle"></div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="services">
+        <div class="geometric-bg">
+            <div class="bg-circle"></div>
+            <div class="bg-diamond"></div>
+        </div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-text">Servicios Especializados</h2>
+                <p class="section-subtitle animate-text">
+                    Soluciones integrales diseñadas para proteger y hacer crecer tu patrimonio empresarial.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-delay="0">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 3v18h18"/>
+                            <path d="M7 16l4-8 4 8 4-16"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title animate-text">Asesoría Financiera</h3>
+                    <p class="service-description animate-text">
+                        Estrategias de inversión, planificación fiscal y optimización de recursos para maximizar rentabilidad.
+                    </p>
+                </div>
+
+                <div class="service-card" data-delay="200">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 3L2 8v13l10 5 10-5V8L12 3z"/>
+                            <path d="M12 22v-9"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title animate-text">Derecho Corporativo</h3>
+                    <p class="service-description animate-text">
+                        Estructuración legal, contratos comerciales y protección jurídica integral para tu empresa.
+                    </p>
+                </div>
+
+                <div class="service-card" data-delay="400">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title animate-text">Compliance</h3>
+                    <p class="service-description animate-text">
+                        Cumplimiento normativo, gestión de riesgos y auditorías para garantizar tu tranquilidad.
+                    </p>
+                </div>
+
+                <div class="service-card" data-delay="600">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title animate-text">Due Diligence</h3>
+                    <p class="service-description animate-text">
+                        Análisis exhaustivo de operaciones, fusiones y adquisiciones con máximo detalle.
+                    </p>
+                </div>
+
+                <div class="service-card" data-delay="800">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title animate-text">Consultoría Estratégica</h3>
+                    <p class="service-description animate-text">
+                        Planes de crecimiento, reestructuración y optimización de procesos empresariales.
+                    </p>
+                </div>
+
+                <div class="service-card" data-delay="1000">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M12 14l-4 4h8l-4-4z"/>
+                            <path d="M3 22l9-9 9 9"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title animate-text">Litigios Especializados</h3>
+                    <p class="service-description animate-text">
+                        Representación legal en disputas comerciales, financieras y corporativas complejas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="expertise">
+        <div class="container">
+            <div class="expertise-grid">
+                <div class="expertise-content">
+                    <h2 class="expertise-title animate-text">Experiencia que marca la diferencia</h2>
+                    <p class="expertise-text animate-text">
+                        Nuestro equipo multidisciplinario combina expertise técnico con visión estratégica para ofrecer
+                        soluciones que trascienden lo convencional.
+                    </p>
+
+                    <div class="expertise-list">
+                        <div class="expertise-item">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span class="animate-text">Certificaciones internacionales en finanzas y derecho</span>
+                        </div>
+                        <div class="expertise-item">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span class="animate-text">Tecnología de vanguardia para análisis predictivo</span>
+                        </div>
+                        <div class="expertise-item">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span class="animate-text">Red global de contactos institucionales</span>
+                        </div>
+                        <div class="expertise-item">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span class="animate-text">Respuesta ágil con equipos dedicados 24/7</span>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary">
+                        Conocer al Equipo
+                        <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="expertise-card">
+                    <div class="card-3d">
+                        <div class="roi-card">
+                            <div class="roi-header">
+                                <div class="roi-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 3v18h18"/>
+                                        <path d="M7 16l4-8 4 8 4-16"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="roi-title animate-text">ROI Promedio</h3>
+                                    <div class="roi-number animate-text">+127%</div>
+                                    <p class="roi-subtitle animate-text">En estrategias de inversión implementadas</p>
+                                </div>
+                            </div>
+
+                            <div class="roi-stats">
+                                <div class="roi-stat">
+                                    <div class="roi-stat-value animate-text">$850M</div>
+                                    <div class="roi-stat-label animate-text">Capital protegido</div>
+                                </div>
+                                <div class="roi-stat">
+                                    <div class="roi-stat-value animate-text">200+</div>
+                                    <div class="roi-stat-label animate-text">Casos ganados</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva sección de precios con gráficos animados -->
+    <section id="precios" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title animate-text">Planes de Inversión</h2>
+                <p class="section-subtitle animate-text">
+                    Proyecciones de crecimiento patrimonial con nuestros planes de asesoría integral.
+                </p>
+            </div>
+
+            <!-- Gráfico de líneas animado 3D -->
+            <div class="chart-container">
+                <div class="chart-card">
+                    <h3 class="chart-title animate-text">Proyección de Crecimiento Patrimonial</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="growthChart"></canvas>
+                        <div class="chart-labels">
+                            <div class="chart-label animate-text">
+                                <div class="label-dot" style="background: #166534;"></div>
+                                <span>Plan Estratégico</span>
+                            </div>
+                            <div class="chart-label animate-text">
+                                <div class="label-dot" style="background: #22c55e;"></div>
+                                <span>Plan Ejecutivo</span>
+                            </div>
+                            <div class="chart-label animate-text">
+                                <div class="label-dot" style="background: #d4af37;"></div>
+                                <span>Plan Elite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Planes de precios con tarjetas 3D -->
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-badge">Popular</div>
+                    <h3 class="pricing-title animate-text">Plan Estratégico</h3>
+                    <div class="pricing-amount">
+                        <span class="currency animate-text">$</span>
+                        <span class="amount animate-text">2,500</span>
+                        <span class="period animate-text">/mes</span>
+                    </div>
+                    <p class="pricing-description animate-text">
+                        Ideal para empresas en crecimiento que necesitan asesoría continua.
+                    </p>
+                    <ul class="pricing-features">
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Consultas ilimitadas
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Revisión trimestral
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Soporte 24/7
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Análisis de mercado
+                        </li>
+                    </ul>
+                    <button class="btn-primary pricing-btn">
+                        Comenzar Ahora
+                        <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge featured-badge">Recomendado</div>
+                    <h3 class="pricing-title animate-text">Plan Ejecutivo</h3>
+                    <div class="pricing-amount">
+                        <span class="currency animate-text">$</span>
+                        <span class="amount animate-text">5,000</span>
+                        <span class="period animate-text">/mes</span>
+                    </div>
+                    <p class="pricing-description animate-text">
+                        Para empresas consolidadas que buscan maximizar su rentabilidad.
+                    </p>
+                    <ul class="pricing-features">
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Todo del Plan Estratégico
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Asesor dedicado
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Auditorías mensuales
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Estrategia de inversión personalizada
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Representación legal incluida
+                        </li>
+                    </ul>
+                    <button class="btn-secondary pricing-btn">
+                        Comenzar Ahora
+                        <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-badge">Premium</div>
+                    <h3 class="pricing-title animate-text">Plan Elite</h3>
+                    <div class="pricing-amount">
+                        <span class="currency animate-text">$</span>
+                        <span class="amount animate-text">10,000</span>
+                        <span class="period animate-text">/mes</span>
+                    </div>
+                    <p class="pricing-description animate-text">
+                        Solución completa para corporaciones y grandes patrimonios.
+                    </p>
+                    <ul class="pricing-features">
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Todo del Plan Ejecutivo
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Equipo multidisciplinario dedicado
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Due diligence ilimitado
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Acceso a red global de inversores
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Eventos exclusivos
+                        </li>
+                        <li class="animate-text">
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Consultoría internacional
+                        </li>
+                    </ul>
+                    <button class="btn-primary pricing-btn">
+                        Contactar
+                        <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Comparación visual interactiva -->
+            <div class="comparison-container">
+                <h3 class="comparison-title animate-text">Comparación de ROI por Plan</h3>
+                <div class="bars-chart">
+                    <div class="bar-group">
+                        <div class="bar-container">
+                            <div class="bar bar-1" data-value="127">
+                                <span class="bar-value">127%</span>
+                            </div>
+                        </div>
+                        <span class="bar-label animate-text">Plan Estratégico</span>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-container">
+                            <div class="bar bar-2" data-value="185">
+                                <span class="bar-value">185%</span>
+                            </div>
+                        </div>
+                        <span class="bar-label animate-text">Plan Ejecutivo</span>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-container">
+                            <div class="bar bar-3" data-value="240">
+                                <span class="bar-value">240%</span>
+                            </div>
+                        </div>
+                        <span class="bar-label animate-text">Plan Elite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contacto" class="cta">
+        <div class="cta-shapes">
+            <div class="cta-cube cta-cube-1"></div>
+            <div class="cta-cube cta-cube-2"></div>
+            <div class="cta-circle"></div>
+            <div class="cta-diamond"></div>
+        </div>
+
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title animate-text">¿Listo para transformar tu estrategia?</h2>
+                <p class="cta-text animate-text">
+                    Agenda una consulta sin compromiso y descubre cómo podemos optimizar tus decisiones financieras y jurídicas.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn-light">
+                        Agendar Consulta Gratuita
+                        <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                    <button class="btn-ghost">
+                        +1 (555) 123-4567
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 3L2 8v13l10 5 10-5V8L12 3z"/>
+                                <path d="M12 22v-9"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">LexFinance</span>
+                    </div>
+                    <p class="footer-description animate-text">
+                        Excelencia en asesoría técnica financiera y jurídica desde 2008.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading animate-text">Servicios</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="animate-text">Asesoría Financiera</a></li>
+                        <li><a href="#" class="animate-text">Derecho Corporativo</a></li>
+                        <li><a href="#" class="animate-text">Compliance</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading animate-text">Empresa</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="animate-text">Sobre Nosotros</a></li>
+                        <li><a href="#" class="animate-text">Equipo</a></li>
+                        <li><a href="#" class="animate-text">Carreras</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading animate-text">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="animate-text">Privacidad</a></li>
+                        <li><a href="#" class="animate-text">Términos</a></li>
+                        <li><a href="#" class="animate-text">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="animate-text">&copy; 2025 LexFinance. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Actualizada la ruta del JavaScript a la carpeta assets/ -->
+    <script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,671 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Palette profesional financiera con todas las variables requeridas */
+  --background: oklch(0.98 0.005 80);
+  --foreground: oklch(0.18 0.01 80);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.01 80);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.01 80);
+  --primary: oklch(0.35 0.08 165);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.24 0.02 80);
+  --secondary-foreground: oklch(0.99 0 0);
+  --muted: oklch(0.94 0.01 80);
+  --muted-foreground: oklch(0.48 0.02 80);
+  --accent: oklch(0.65 0.12 85);
+  --accent-foreground: oklch(0.18 0.01 80);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.88 0.01 80);
+  --input: oklch(0.88 0.01 80);
+  --ring: oklch(0.35 0.08 165);
+  --chart-1: oklch(0.35 0.08 165);
+  --chart-2: oklch(0.65 0.12 85);
+  --chart-3: oklch(0.24 0.02 80);
+  --chart-4: oklch(0.48 0.1 170);
+  --chart-5: oklch(0.7 0.13 80);
+  --radius: 0.5rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.18 0.01 80);
+  --sidebar-primary: oklch(0.35 0.08 165);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.94 0.01 80);
+  --sidebar-accent-foreground: oklch(0.18 0.01 80);
+  --sidebar-border: oklch(0.88 0.01 80);
+  --sidebar-ring: oklch(0.35 0.08 165);
+}
+
+.dark {
+  --background: oklch(0.12 0.01 80);
+  --foreground: oklch(0.98 0.005 80);
+  --card: oklch(0.16 0.01 80);
+  --card-foreground: oklch(0.98 0.005 80);
+  --popover: oklch(0.16 0.01 80);
+  --popover-foreground: oklch(0.98 0.005 80);
+  --primary: oklch(0.45 0.1 165);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.22 0.02 80);
+  --secondary-foreground: oklch(0.98 0.005 80);
+  --muted: oklch(0.22 0.02 80);
+  --muted-foreground: oklch(0.62 0.03 80);
+  --accent: oklch(0.7 0.13 85);
+  --accent-foreground: oklch(0.12 0.01 80);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.22 0.02 80);
+  --input: oklch(0.22 0.02 80);
+  --ring: oklch(0.45 0.1 165);
+  --chart-1: oklch(0.45 0.1 165);
+  --chart-2: oklch(0.7 0.13 85);
+  --chart-3: oklch(0.62 0.08 170);
+  --chart-4: oklch(0.55 0.12 160);
+  --chart-5: oklch(0.75 0.14 80);
+  --sidebar: oklch(0.16 0.01 80);
+  --sidebar-foreground: oklch(0.98 0.005 80);
+  --sidebar-primary: oklch(0.45 0.1 165);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.22 0.02 80);
+  --sidebar-accent-foreground: oklch(0.98 0.005 80);
+  --sidebar-border: oklch(0.22 0.02 80);
+  --sidebar-ring: oklch(0.45 0.1 165);
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-serif: "Playfair Display", "Playfair Display Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Animaciones 3D personalizadas */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+@keyframes rotate3d {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  100% {
+    transform: rotateX(360deg) rotateY(360deg);
+  }
+}
+
+@keyframes dice-roll {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  25% {
+    transform: rotateX(90deg) rotateY(90deg) rotateZ(0deg);
+  }
+  50% {
+    transform: rotateX(180deg) rotateY(180deg) rotateZ(90deg);
+  }
+  75% {
+    transform: rotateX(270deg) rotateY(270deg) rotateZ(180deg);
+  }
+  100% {
+    transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Agregando nuevas animaciones 3D más complejas */
+@keyframes rotate3d-slow {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(360deg) rotateY(360deg) rotateZ(180deg);
+  }
+}
+
+@keyframes rotate3d-fast {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  100% {
+    transform: rotateX(720deg) rotateY(720deg);
+  }
+}
+
+@keyframes dice-complex {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(1);
+  }
+  25% {
+    transform: rotateX(90deg) rotateY(180deg) rotateZ(45deg) scale(1.05);
+  }
+  50% {
+    transform: rotateX(180deg) rotateY(360deg) rotateZ(90deg) scale(1);
+  }
+  75% {
+    transform: rotateX(270deg) rotateY(540deg) rotateZ(135deg) scale(1.05);
+  }
+  100% {
+    transform: rotateX(360deg) rotateY(720deg) rotateZ(180deg) scale(1);
+  }
+}
+
+@keyframes float-tilt {
+  0%,
+  100% {
+    transform: translateY(0) rotateX(5deg) rotateY(-5deg);
+  }
+  50% {
+    transform: translateY(-15px) rotateX(-5deg) rotateY(5deg);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-right {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce-subtle {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes pulse-subtle {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes pulse-slow {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes text-glow {
+  0%,
+  100% {
+    text-shadow: 0 0 10px oklch(0.35 0.08 165 / 0.3);
+  }
+  50% {
+    text-shadow: 0 0 20px oklch(0.35 0.08 165 / 0.6), 0 0 30px oklch(0.35 0.08 165 / 0.3);
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-very-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotate-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes count-up {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes card-entrance {
+  from {
+    opacity: 0;
+    transform: rotateY(-15deg) translateZ(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: rotateY(0deg) translateZ(0px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-rotate3d {
+  animation: rotate3d 20s linear infinite;
+}
+
+/* Clases para las nuevas animaciones */
+.animate-rotate3d-slow {
+  animation: rotate3d-slow 30s linear infinite;
+}
+
+.animate-rotate3d-fast {
+  animation: rotate3d-fast 10s linear infinite;
+}
+
+.animate-dice {
+  animation: dice-roll 8s ease-in-out infinite;
+}
+
+.animate-dice-complex {
+  animation: dice-complex 12s ease-in-out infinite;
+}
+
+.animate-float-tilt {
+  animation: float-tilt 8s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slide-up 1s ease-out forwards;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.8s ease-out forwards;
+}
+
+.animate-slide-right {
+  animation: slide-right 1s ease-out forwards;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 1s ease-out forwards;
+}
+
+.animate-fade-in-left {
+  animation: fade-in-left 0.6s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 1.2s ease-out forwards;
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle 3s ease-in-out infinite;
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 3s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+.animate-text-glow {
+  animation: text-glow 3s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+.animate-spin-very-slow {
+  animation: spin-very-slow 40s linear infinite;
+}
+
+.animate-rotate-slow {
+  animation: rotate-slow 15s linear infinite;
+}
+
+.animate-count-up {
+  animation: count-up 1.5s ease-out forwards;
+}
+
+.animate-card-entrance {
+  animation: card-entrance 1s ease-out forwards;
+}
+
+/* Clase para elementos que animan cuando entran en viewport */
+.animate-in {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+/* Estilos para elementos 3D */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.perspective {
+  perspective: 1000px;
+}
+
+/* Shadow mejorado para efectos 3D */
+.shadow-3xl {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 100px -20px oklch(0.35 0.08 165 / 0.2);
+}
+
+/* Card Stacking Scroll para móvil y tablet */
+@keyframes bar-grow {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes line-draw {
+  from {
+    stroke-dashoffset: 300;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes donut-fill {
+  from {
+    stroke-dashoffset: 251;
+  }
+  to {
+    stroke-dashoffset: var(--donut-offset, 63);
+  }
+}
+
+@keyframes number-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.animate-bar-grow {
+  animation: bar-grow 1s ease-out forwards;
+  transform-origin: bottom;
+}
+
+.animate-line-draw {
+  stroke-dasharray: 300;
+  stroke-dashoffset: 300;
+  animation: line-draw 2s ease-out forwards;
+}
+
+.animate-donut-fill {
+  stroke-dasharray: 251;
+  stroke-dashoffset: 251;
+  animation: donut-fill 1.5s ease-out forwards;
+}
+
+.animate-number-pulse {
+  animation: number-pulse 2s ease-in-out infinite;
+}
+
+/* Card Stacking Scroll - Mobile & Tablet */
+@media (max-width: 1023px) {
+  .card-stack-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* Added padding bottom for scroll space */
+    padding-bottom: 60vh;
+  }
+
+  .card-stack-item {
+    position: sticky;
+    /* Improved sticky positioning with better top values */
+    top: 80px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+  }
+
+  /* Staggered z-index and top values for stacking effect */
+  .card-stack-item:nth-child(1) {
+    z-index: 6;
+    top: 80px;
+  }
+  .card-stack-item:nth-child(2) {
+    z-index: 5;
+    top: 100px;
+  }
+  .card-stack-item:nth-child(3) {
+    z-index: 4;
+    top: 120px;
+  }
+  .card-stack-item:nth-child(4) {
+    z-index: 3;
+    top: 140px;
+  }
+  .card-stack-item:nth-child(5) {
+    z-index: 2;
+    top: 160px;
+  }
+  .card-stack-item:nth-child(6) {
+    z-index: 1;
+    top: 180px;
+  }
+
+  /* Enhanced card styling with better shadow and spacing */
+  .card-stack-item .service-card {
+    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.12), 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 0;
+    min-height: 280px;
+    background: var(--card);
+    border: 1px solid var(--border);
+  }
+
+  /* Scale and shadow on scroll for depth */
+  .card-stack-item:nth-child(1) .service-card {
+    transform: scale(1);
+  }
+  .card-stack-item:nth-child(2) .service-card {
+    transform: scale(0.98);
+  }
+  .card-stack-item:nth-child(3) .service-card {
+    transform: scale(0.96);
+  }
+  .card-stack-item:nth-child(4) .service-card {
+    transform: scale(0.94);
+  }
+  .card-stack-item:nth-child(5) .service-card {
+    transform: scale(0.92);
+  }
+  .card-stack-item:nth-child(6) .service-card {
+    transform: scale(0.9);
+  }
+}
+
+/* Tablet specific adjustments */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .card-stack-container {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .card-stack-item .service-card {
+    min-height: 240px;
+  }
+}
+
+/* Small mobile adjustments */
+@media (max-width: 639px) {
+  .card-stack-item {
+    top: 70px;
+  }
+
+  .card-stack-item:nth-child(1) {
+    top: 70px;
+  }
+  .card-stack-item:nth-child(2) {
+    top: 85px;
+  }
+  .card-stack-item:nth-child(3) {
+    top: 100px;
+  }
+  .card-stack-item:nth-child(4) {
+    top: 115px;
+  }
+  .card-stack-item:nth-child(5) {
+    top: 130px;
+  }
+  .card-stack-item:nth-child(6) {
+    top: 145px;
+  }
+
+  .card-stack-item .service-card {
+    min-height: 260px;
+    padding: 1.5rem;
+  }
+}
+
+/* Desktop: comportamiento normal de grid */
+@media (min-width: 1024px) {
+  .card-stack-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding-bottom: 0;
+  }
+
+  .card-stack-item {
+    position: relative;
+    top: auto;
+    z-index: auto;
+  }
+
+  .card-stack-item .service-card {
+    transform: scale(1);
+    min-height: auto;
+  }
+}
